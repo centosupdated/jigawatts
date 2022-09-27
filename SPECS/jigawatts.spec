@@ -10,7 +10,7 @@
 
 Name:    %{uname}
 Version: 1.21.0.0.0
-Release: 2%{?dist}
+Release: 3%{?dist}
 Summary: Java CRIU helper
 License: GPLv2 with exceptions
 URL:     https://github.com/chflood/%{uname}
@@ -69,9 +69,13 @@ rm -rf $RPM_BUILD_ROOT
 %{_javadocdir}/%{name}
 
 %changelog
-* Thu Sep 02 2021 Jiri vanek <jvanek@redhat.com> - 1.21.0.0.0-2
-- Added gating yaml
-- Resolves: rhbz#1982964
+* Sat Feb 19 2022 Andrew Hughes <gnu.andrew@redhat.com> - 1.21.0.0.0-3
+- Bump release for RHEL 8.6 build.
+- Resolves: rhbz#2000911
+
+* Thu Sep 02 2021 Jiri Vanek <jvanek@redhat.com> - 1.21.0.0.0-2
+- Added gating.yaml
+- Resolves: rhbz#2000911
 
 * Tue Aug 31 2021 Andrew Hughes <gnu.andrew@redhat.com> - 1.21.0.0.0-1
 - Rebase to upstream release, 1.21.0.0.0.
