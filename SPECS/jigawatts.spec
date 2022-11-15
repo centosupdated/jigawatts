@@ -10,7 +10,7 @@
 
 Name:    %{uname}
 Version: 1.21.0.0.0
-Release: 3%{?dist}
+Release: 4%{?dist}
 Summary: Java CRIU helper
 License: GPLv2 with exceptions
 URL:     https://github.com/chflood/%{uname}
@@ -69,9 +69,9 @@ rm -rf $RPM_BUILD_ROOT
 %{_javadocdir}/%{name}
 
 %changelog
-* Wed Apr 06 2022 Andrew Hughes <gnu.andrew@redhat.com> - 1.21.0.0.0-3
-- Bump release number to make RHEL 9 GA build later than RHEL 9 Beta build
-- Resolves: rhbz#2070382
+* Wed Apr 06 2022 Andrew Hughes <gnu.andrew@redhat.com> - 1.21.0.0.0-4
+- Bump release number to make RHEL 9.1 build later than RHEL 9 Beta & RHEL 9 GA builds
+- Resolves: rhbz#2071920
 
 * Thu Sep 02 2021 Jiri Vanek <jvanek@redhat.com> - 1.21.0.0.0-2
 - Added gating yaml
